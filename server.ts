@@ -1,20 +1,20 @@
 import 'dotenv/config';
-import express, { Request, Response } from 'express';
+import express, { type Request, type Response } from 'express';
 import crypto from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import {
   CURRENCIES,
-  CurrencyCode,
   MAX_APPLICATION_BUDGET,
   MIN_APPLICATION_BUDGET,
-  PaymentPlan,
-  PaymentProvider,
-  ProjectApplication,
   classifyTier,
   computePaymentAmounts,
   formatMoney,
+  type CurrencyCode,
+  type PaymentPlan,
+  type PaymentProvider,
+  type ProjectApplication,
 } from './src/lib/pricing.ts';
 
 const __filename = fileURLToPath(import.meta.url);
