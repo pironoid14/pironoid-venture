@@ -1,6 +1,7 @@
 import { useMemo, useState } from 'react';
 import { CreditCard, FileText, Trash2 } from 'lucide-react';
-import { ProjectApplication, formatMoney } from '../lib/pricing';
+import { formatMoney } from '../lib/pricing';
+import type { ProjectApplication } from '../lib/pricing';
 
 interface ApplicationsLedgerSectionProps {
   applications: ProjectApplication[];

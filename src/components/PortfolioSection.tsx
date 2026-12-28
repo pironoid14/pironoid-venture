@@ -1,4 +1,5 @@
-import { CurrencyCode, formatMoney } from '../lib/pricing';
+import { formatMoney } from '../lib/pricing';
+import type { CurrencyCode } from '../lib/pricing';
 import { ResilientImage } from './ResilientImage';
 
 interface PortfolioSectionProps {

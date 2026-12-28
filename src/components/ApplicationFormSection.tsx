@@ -1,4 +1,5 @@
-import { FormEvent, useEffect, useState } from 'react';
+import { useEffect, useState } from 'react';
+import type { FormEvent } from 'react';
 import {
   AlertCircle,
   ArrowRight,
@@ -9,14 +10,13 @@ import {
 } from 'lucide-react';
 import {
   CURRENCIES,
-  CurrencyCode,
   MAX_APPLICATION_BUDGET,
   MIN_APPLICATION_BUDGET,
-  ProjectApplication,
   classifyTier,
   computePaymentAmounts,
   formatMoney,
 } from '../lib/pricing';
+import type { CurrencyCode, ProjectApplication } from '../lib/pricing';
 
 interface ApplicationFormSectionProps {
   currency: CurrencyCode;

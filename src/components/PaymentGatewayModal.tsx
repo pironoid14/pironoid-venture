@@ -1,4 +1,5 @@
-import { FormEvent, useState } from 'react';
+import { useState } from 'react';
+import type { FormEvent } from 'react';
 import {
   AlertCircle,
   Check,
@@ -8,12 +9,12 @@ import {
   Lock,
   X,
 } from 'lucide-react';
-import {
+import { formatMoney } from '../lib/pricing';
+import type {
   GatewayConfig,
   PaymentPlan,
   PaymentProvider,
   ProjectApplication,
-  formatMoney,
 } from '../lib/pricing';
 
 interface PaymentGatewayModalProps {

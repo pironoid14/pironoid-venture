@@ -1,10 +1,10 @@
 import { ArrowRight } from 'lucide-react';
 import {
-  CurrencyCode,
   MAX_APPLICATION_BUDGET,
   MIN_APPLICATION_BUDGET,
   formatMoney,
 } from '../lib/pricing';
+import type { CurrencyCode } from '../lib/pricing';
 import { ResilientImage } from './ResilientImage';
 
 interface HeroSectionProps {

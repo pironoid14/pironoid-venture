@@ -1,5 +1,6 @@
 import { CheckCircle2, Printer, X } from 'lucide-react';
-import { ProjectApplication, formatMoney } from '../lib/pricing';
+import { formatMoney } from '../lib/pricing';
+import type { ProjectApplication } from '../lib/pricing';
 
 interface ReceiptModalProps {
   application: ProjectApplication;

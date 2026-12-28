@@ -8,10 +8,12 @@ import { PaymentGatewayModal } from './components/PaymentGatewayModal';
 import { PortfolioSection } from './components/PortfolioSection';
 import { ReceiptModal } from './components/ReceiptModal';
 import {
-  CurrencyCode,
-  GatewayConfig,
   MAX_APPLICATION_BUDGET,
   MIN_APPLICATION_BUDGET,
+} from './lib/pricing';
+import type {
+  CurrencyCode,
+  GatewayConfig,
   ProjectApplication,
   ServicePackage,
 } from './lib/pricing';

@@ -1,11 +1,10 @@
 import { ArrowUpRight, Check } from 'lucide-react';
 import {
   CURRENCIES,
-  CurrencyCode,
   SERVICE_PACKAGES,
-  ServicePackage,
   formatMoney,
 } from '../lib/pricing';
+import type { CurrencyCode, ServicePackage } from '../lib/pricing';
 
 interface PackagesSectionProps {
   currency: CurrencyCode;
